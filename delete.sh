@@ -39,7 +39,6 @@ remove_block "$HOME/.zshrc"
 remove_block "$HOME/.config/fish/config.fish"
 
 if [[ -d "$AUTOVENV_DIR" ]]; then
-    local answer
     if [[ "${1:-}" == "--yes" || "${1:-}" == "-y" ]]; then
         answer="y"
     else
