@@ -5,7 +5,7 @@
 #   - optionally removes the universal venv (prompts unless --yes is given)
 #
 # Usage: bash delete.sh [--yes]
-
+echo "starting delete!"
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
