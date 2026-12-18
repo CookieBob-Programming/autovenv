@@ -83,3 +83,6 @@ Remove the `# autovenv` block from your rc file, then optionally delete the univ
 ```sh
 rm -rf ~/.universalvenv
 ```
+
+
+license MIT
