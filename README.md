@@ -85,4 +85,4 @@ rm -rf ~/.universalvenv
 ```
 
 
-license MIT
+license: MIT
